@@ -1,0 +1,102 @@
+JAVA PROGRAMMING - SOLUTION INDEX
+
+01 Conditional Statements
+--------------------------------------------------
+PositiveNegativeZero - Positive, Negative, or Zero
+EvenOrOdd - Even or Odd
+LargestOfTwo - Largest of Two Numbers
+LargestOfThree - Largest of Three Numbers
+LeapYear - Leap Year
+StudentGrade - Student Grade
+VowelOrConsonant - Vowel or Consonant
+VotingEligibility - Eligibility to Vote
+
+02 Loops and Control
+--------------------------------------------------
+PrintNumbers - Print Numbers 1 to 100
+SumNaturalNumbers - Sum of First n Natural Numbers
+MultiplicationTable - Multiplication Table
+Factorial - Factorial
+ReverseNumber - Reverse a Number
+PalindromeNumber - Palindrome Number
+CountDigits - Count Digits
+SumDigits - Sum of Digits
+PrimeNumber - Prime Number Check
+Primes1To100 - Prime Numbers from 1 to 100
+
+03 Switch Case
+--------------------------------------------------
+SimpleCalculator - Simple Calculator
+DayOfWeek - Day of the Week
+MonthName - Month Name
+MenuDrivenCalculator - Menu-Driven Calculator
+VowelUsingSwitch - Vowel Using Switch
+AreaCalculator - Area Calculator
+
+04 Patterns
+--------------------------------------------------
+StarTriangle - Star Triangle
+InvertedStarTriangle - Inverted Star Triangle
+NumberTriangle - Number Triangle
+RepeatedNumberPattern - Repeated Number Pattern
+ReverseNumberPattern - Reverse Number Pattern
+RightAlignedStar - Right-Aligned Star Pattern
+PyramidPattern - Pyramid Pattern
+DiamondPattern - Diamond Pattern
+NumberPyramid - Number Pyramid
+FloydsTriangle - Floyd's Triangle
+
+05 ATM
+--------------------------------------------------
+ATMSimulation - ATM Simulation
+
+06 Basic Arrays
+--------------------------------------------------
+ReadDisplayArray - Read and Display Array
+SumArray - Sum of Array Elements
+AverageArray - Average of Array Elements
+LargestArray - Find Largest Element
+SmallestArray - Find Smallest Element
+CountEvenOdd - Count Even and Odd Numbers
+CountPositiveNegativeZero - Count Positive, Negative, and Zero
+SearchArrayElement - Search an Element
+CountOccurrence - Count Occurrence of an Element
+ReverseArray - Reverse an Array
+
+07 Intermediate Arrays
+--------------------------------------------------
+CopyArray - Copy an Array
+SortAscending - Sort Array Ascending
+SortDescending - Sort Array Descending
+SecondLargest - Second Largest Element
+SecondSmallest - Second Smallest Element
+RemoveDuplicates - Remove Duplicate Elements
+FindDuplicates - Find Duplicate Elements
+SeparateEvenOdd - Separate Even and Odd Elements
+FrequencyArray - Frequency of Each Element
+LeftRotateArray - Left Rotate Array by One
+
+08 Searching and Special Arrays
+--------------------------------------------------
+LinearSearch - Linear Search
+BinarySearch - Binary Search (sorted array)
+MissingNumber - Missing Number from 1 to n
+MaximumDifference - Maximum Difference (larger later element)
+PairGivenSum - Pairs with Given Sum
+
+09 Two Dimensional Arrays
+--------------------------------------------------
+MatrixInputOutput - Matrix Input and Output
+MatrixAddition - Matrix Addition
+MatrixSubtraction - Matrix Subtraction
+MatrixMultiplication - Matrix Multiplication
+MatrixTranspose - Transpose of Matrix
+DiagonalSum - Sum of Main Diagonal
+IdentityMatrix - Check Identity Matrix
+LargestInMatrix - Largest Element in Matrix
+RowColumnSum - Row and Column Sum
+MatrixPatternDiagonal - Matrix Pattern and Diagonal
+
+10 Practice Challenge
+--------------------------------------------------
+StudentMarksUsingArray - Student Marks Using Array
